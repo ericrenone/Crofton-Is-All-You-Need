@@ -3,8 +3,6 @@
 
 **Geometry-Native Networks (GNN)** — a hardware–architecture co-design whose central thesis is that the Euclidean dot product is the flat-space limit of the Minkowski inner product, the Poincaré disk is the conformal model that makes that limit visible, and the **Crofton formula, Buffon's noodle, Funk transform, Radon–Riesz property, and Radonifying operators** supply the integral-geometric backbone. The rotation (via dual-mode CORDIC) is the primitive that spans flat, curved, and integral geometries at the hardware level.
 
-*Version 6 — novel synthesis incorporating the full integral-geometry toolkit (Crofton/Buffon/Funk, Radon–Riesz/Radonifying operators, tomographic reconstruction, network tomography) with the Poincaré disk, Lorentz/Minkowski geometry, Mixture-of-Curvature routing, and the complete 2025–2026 SOTA in hyperbolic LLMs, Lorentz-equivariant networks, and CORDIC inference hardware.*
-
 ---
 
 ## Status
